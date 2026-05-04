@@ -230,33 +230,10 @@
         .about-visual {
             position: relative;
         }
-        .about-visual .placeholder-portrait {
-            width: 100%; aspect-ratio: 3/4;
-            background: var(--surface);
-            border: 1px solid var(--surface-light);
-            display: flex; flex-direction: column;
-            align-items: center; justify-content: center;
-            gap: 12px;
-        }
-        .about-visual .placeholder-portrait span {
-            font-size: 13px; color: var(--text-muted);
-            letter-spacing: 2px; text-transform: uppercase;
-            font-weight: 300;
-        }
-        .about-visual .placeholder-portrait .ph-icon {
-            font-size: 36px; color: var(--surface-light);
-        }
         .about-text p {
             font-size: 16px; line-height: 1.9;
             font-weight: 300; color: var(--text-muted);
             margin-bottom: 20px;
-        }
-        .about-text .placeholder-note {
-            font-size: 13px; color: var(--accent);
-            font-style: italic; line-height: 1.6;
-            border-left: 2px solid var(--accent);
-            padding-left: 16px;
-            margin-top: 24px;
         }
 
         /* ─── COMMISSION ─── */
@@ -270,11 +247,6 @@
             font-size: 15px; color: var(--text-muted);
             font-weight: 300; max-width: 520px;
             margin: 0 auto 40px; line-height: 1.8;
-        }
-        .commission .placeholder-note {
-            font-size: 13px; color: var(--accent);
-            font-style: italic; line-height: 1.6;
-            max-width: 420px; margin: 0 auto;
         }
 
         /* ─── CONTACT ─── */
@@ -298,11 +270,6 @@
             margin-top: 16px;
             font-size: 13px; color: var(--text-muted);
             letter-spacing: 2px;
-        }
-        .contact .placeholder-note {
-            font-size: 13px; color: var(--accent);
-            font-style: italic; line-height: 1.6;
-            max-width: 420px; margin: 24px auto 0;
         }
 
         /* ─── FOOTER ─── */
@@ -360,13 +327,6 @@
         .modal-info .modal-description {
             font-size: 14px; line-height: 1.8;
             color: var(--text-muted); font-weight: 300;
-            margin-bottom: 32px;
-        }
-        .modal-info .placeholder-note {
-            font-size: 12px; color: var(--accent);
-            font-style: italic; line-height: 1.6;
-            border-left: 2px solid var(--accent);
-            padding-left: 12px;
             margin-bottom: 32px;
         }
         .btn-inquire {
@@ -499,7 +459,7 @@
         </div>
 
         <div class="gallery-item reveal" onclick="openModal(1)">
-            <img src="img/praca2.jpg" alt="Undertow" loading="lazy" style="object-position: top;">
+            <img src="img/praca2.jpg" alt="Undertow" loading="lazy" style="object-position: center 20%;">
             <div class="item-overlay">
                 <h3>Undertow</h3>
                 <p>Oil on canvas &bull; 2025</p>
@@ -507,26 +467,10 @@
         </div>
 
         <div class="gallery-item reveal" onclick="openModal(2)">
-            <img src="img/praca3.jpg" alt="Before the Storm" loading="lazy" style="object-position: top;">
+            <img src="img/praca3.jpg" alt="Before the Storm" loading="lazy" style="object-position: center 20%;">
             <div class="item-overlay">
                 <h3>Before the Storm</h3>
                 <p>Oil on canvas &bull; 2025</p>
-            </div>
-        </div>
-
-        <div class="gallery-item reveal" onclick="openModal(3)">
-            <img src="img/praca3.jpg" alt="Shoreline" loading="lazy" style="object-position: bottom;">
-            <div class="item-overlay">
-                <h3>Shoreline</h3>
-                <p>Oil on canvas &bull; 2024</p>
-            </div>
-        </div>
-
-        <div class="gallery-item reveal" onclick="openModal(4)">
-            <img src="img/praca2.jpg" alt="The Keeper" loading="lazy" style="object-position: bottom;">
-            <div class="item-overlay">
-                <h3>The Keeper</h3>
-                <p>Oil on canvas &bull; 2024</p>
             </div>
         </div>
 
@@ -547,9 +491,6 @@
         <p>
             A lifelong sailor, Krawczyk paints what he lives — spending months at sea before returning to the studio to translate the experience onto canvas.
         </p>
-        <p class="placeholder-note">
-            Tomasz, tu wstawimy Twoje prawdziwe bio — kim jesteś, skąd się wzięło malarstwo, co Cię inspiruje. 3-4 zdania wystarczą.
-        </p>
     </div>
 </section>
 
@@ -562,9 +503,6 @@
             Have a view from your boat, your coast, your favourite anchorage? Tomasz accepts private commissions — a painting made from your coordinates, your light, your sea.
         </p>
         <a href="mailto:tomasz@krawczyk.art?subject=Commission%20Inquiry&body=Hi%20Tomasz%2C%0A%0AI%27d%20like%20to%20discuss%20a%20private%20commission.%0A%0A" class="btn-inquire">Inquire about a commission</a>
-        <p class="placeholder-note" style="margin-top: 32px;">
-            Tomasz, ta sekcja jest pod Twoich ludzi z jachtów — ktoś chce obraz swojego widoku z pokładu, swojej zatoki. Możemy tu dodać opis procesu, czas realizacji, przedział cenowy.
-        </p>
     </div>
 </section>
 
@@ -578,9 +516,6 @@
         </div>
         <p class="contact-sub">
             Warsaw, Poland
-        </p>
-        <p class="placeholder-note">
-            Tomasz, tutaj wstawimy Twój prawdziwy mail i ewentualnie telefon. Linki do social media też mogą tu być. Domena krawczyk.art to ~50 zł/rok, ale możemy wybrać dowolną inną.
         </p>
     </div>
 </section>
@@ -601,7 +536,6 @@
             <h2 id="modal-title"></h2>
             <div class="modal-details" id="modal-details"></div>
             <p class="modal-description" id="modal-desc"></p>
-            <p class="placeholder-note" id="modal-note"></p>
             <div id="modal-actions"></div>
         </div>
     </div>
@@ -615,50 +549,27 @@
             objectPosition: 'center',
             label: 'Available',
             title: 'Coastal Horizon',
-            details: '<span>Oil on canvas</span><span>2025</span><span>Wymiary: do uzupełnienia</span><span>Price on request</span>',
+            details: '<span>Oil on canvas</span><span>2025</span><span>Price on request</span>',
             desc: 'A panoramic seascape capturing the Mediterranean light at golden hour — layered mountains dissolving into haze, the sea shifting from deep cobalt to translucent turquoise.',
-            note: 'Tomasz, ten obraz oznaczyłem jako dostępny do sprzedaży. Ktoś klika "Inquire" i otwiera mu się mail do Ciebie. Podaj mi prawdziwy tytuł i wymiary.',
             actions: '<a href="mailto:tomasz@krawczyk.art?subject=Inquiry%20—%20Coastal%20Horizon" class="btn-inquire">Inquire about this piece</a>'
         },
         {
             img: 'img/praca2.jpg',
-            objectPosition: 'top',
+            objectPosition: 'center 20%',
             label: 'Painting',
             title: 'Undertow',
-            details: '<span>Oil on canvas, impasto</span><span>2025</span><span>Wymiary: do uzupełnienia</span>',
+            details: '<span>Oil on canvas, impasto</span><span>2025</span>',
             desc: 'Heavy impasto work — the collision of sand and sea abstracted into pure texture and force. Gold earth meets deep blue-black water.',
-            note: 'Tomasz, tu wstawimy prawdziwy tytuł, wymiary, technikę i rok. Jak chcesz, możesz dodać krótką historię — gdzie byłeś jak to malowałeś.',
             actions: '<a href="mailto:tomasz@krawczyk.art?subject=Inquiry%20—%20Undertow" class="btn-inquire">Inquire</a><a href="#works" class="btn-secondary" onclick="closeModal()">View all works</a>'
         },
         {
             img: 'img/praca3.jpg',
-            objectPosition: 'top',
+            objectPosition: 'center 20%',
             label: 'Painting',
             title: 'Before the Storm',
-            details: '<span>Oil on canvas</span><span>2025</span><span>Wymiary: do uzupełnienia</span>',
+            details: '<span>Oil on canvas</span><span>2025</span>',
             desc: 'Dark clouds breaking open with golden light — the tension right before a squall. Expressive, almost abstract in its energy.',
-            note: 'Każdy obraz ma takie okienko po kliknięciu — z pełnymi detalami i przyciskiem do kontaktu. Podaj mi dane do każdego.',
             actions: '<a href="mailto:tomasz@krawczyk.art?subject=Inquiry%20—%20Before%20the%20Storm" class="btn-inquire">Inquire</a><a href="#works" class="btn-secondary" onclick="closeModal()">View all works</a>'
-        },
-        {
-            img: 'img/praca3.jpg',
-            objectPosition: 'bottom',
-            label: 'Painting',
-            title: 'Shoreline',
-            details: '<span>Oil on canvas</span><span>2024</span><span>Wymiary: do uzupełnienia</span>',
-            desc: 'Aerial perspective of breaking waves against sand — vivid cyan against warm earth. The constant negotiation between land and sea.',
-            note: 'Prawdziwy tytuł i detale od Ciebie. Jeśli jest do sprzedaży — dodamy "Available" tak jak przy pierwszym.',
-            actions: '<a href="mailto:tomasz@krawczyk.art?subject=Inquiry%20—%20Shoreline" class="btn-inquire">Inquire</a><a href="#works" class="btn-secondary" onclick="closeModal()">View all works</a>'
-        },
-        {
-            img: 'img/praca2.jpg',
-            objectPosition: 'bottom',
-            label: 'Painting',
-            title: 'The Keeper',
-            details: '<span>Oil on canvas</span><span>2024</span><span>Wymiary: do uzupełnienia</span>',
-            desc: 'A red lighthouse standing resolute against open water — thick palette knife work giving the structure weight and presence against the calm turquoise sea.',
-            note: 'Latarnia — świetny motyw morski. Prawdziwy tytuł i detale od Ciebie.',
-            actions: '<a href="mailto:tomasz@krawczyk.art?subject=Inquiry%20—%20The%20Keeper" class="btn-inquire">Inquire</a><a href="#works" class="btn-secondary" onclick="closeModal()">View all works</a>'
         }
     ];
 
@@ -671,7 +582,6 @@
         document.getElementById('modal-title').textContent = p.title;
         document.getElementById('modal-details').innerHTML = p.details;
         document.getElementById('modal-desc').textContent = p.desc;
-        document.getElementById('modal-note').innerHTML = p.note;
         document.getElementById('modal-actions').innerHTML = p.actions;
         document.getElementById('modal').classList.add('active');
         document.body.style.overflow = 'hidden';
